@@ -26,6 +26,12 @@ Same Stripe processing either way. The difference: no platform takes a cut of ev
 
 **Pay $49 once. Own your storefront. Keep your margin.**
 
+## 30-Second Live Demo (0% Platform Fee · 9/9 Security Tests · 4-Tool MCP)
+
+[![zero-fee-storefront-kit 30s demo](https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.gif)](https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.mp4)
+
+*[Watch full 30s HD video with audio →](https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.mp4)*
+
 ---
 
 ## Quick Start (100% Free MIT Core — Zero Dependencies)
