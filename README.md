@@ -3,10 +3,36 @@
 [![CI](https://github.com/chaladshop/zero-fee-storefront-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/chaladshop/zero-fee-storefront-kit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-store.chaladshop.www%2Fai--tools-0f172a)](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop)
 
 # Sell Digital Products. Keep the Platform Fee.
 
 ## `zero-fee-storefront-kit` — a self-hosted storefront on Cloudflare Workers + D1 + Stripe + Resend. $49 one-time. $0/mo hosting. 0% platform fee.
+
+<!-- LIVE-MCP-START -->
+## Try Live MCP (Zero Install)
+
+Test the hosted Chaladshop MCP server directly in Claude Code, Cursor, or any Streamable HTTP MCP client — **no local install required** (listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop) as `store.chaladshop.www/ai-tools`):
+
+```bash
+claude mcp add --transport http chaladshop https://www.chaladshop.store/mcp
+```
+
+Or add to your Cursor / MCP client config (`https://www.chaladshop.store/mcp`, Streamable HTTP):
+
+```json
+{
+  "mcpServers": {
+    "chaladshop": {
+      "type": "http",
+      "url": "https://www.chaladshop.store/mcp"
+    }
+  }
+}
+```
+
+Hosted tools: `estimate_context_tokens`, `audit_skill_markdown`, `calculate_storefront_fees`, `list_chaladshop_mit_tools`.
+<!-- LIVE-MCP-END -->
 
 - **Stripe Checkout, wired end-to-end** — `worker/src/checkout.ts`, `worker/src/webhooks/stripe.ts`
 - **Product catalog in D1** — `migrations/0001_init.sql`, `worker/src/products.ts`, `seed/products.json`
@@ -80,3 +106,7 @@ npx skills add chaladshop/zero-fee-storefront-kit --skill zero-fee-storefront-ki
 👉 **Get the Pro Pack ($49, 20% off with `LAUNCH20`):** [www.chaladshop.store](https://www.chaladshop.store) · [chaladshop.gumroad.com](https://chaladshop.gumroad.com/)
 
 See [`THREAT_MODEL.md`](THREAT_MODEL.md) for explicit security guarantees and non-goals.
+
+---
+
+If this saves you time or fees, a star helps other developers find it.
