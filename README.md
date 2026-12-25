@@ -5,6 +5,8 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-store.chaladshop.www%2Fai--tools-0f172a)](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chaladshop-zero-fee-storefront-kit-9ea7009b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chaladshop-zero-fee-storefront-kit-9ea7009b)
+
 # Sell Digital Products. Keep the Platform Fee.
 
 ## `zero-fee-storefront-kit` — a self-hosted storefront on Cloudflare Workers + D1 + Stripe + Resend. $49 one-time. $0/mo hosting. 0% platform fee.
