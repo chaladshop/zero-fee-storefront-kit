@@ -5,6 +5,16 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-store.chaladshop.www%2Fai--tools-0f172a)](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop)
 
+
+## 30-Second Live Demo
+
+[![zero-fee-storefront-kit 30s Demo](https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.gif)](https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.mp4)
+
+- **Watch HD MP4 (1280x720):** https://www.chaladshop.store/demos/media/demo-zero-fee-storefront-kit.mp4
+- **Live Endpoint / Catalog:** https://www.chaladshop.store/mcp/storefront
+- **Optional Pro Pack ($49, use `LAUNCH20` for 20% off):** https://buy.stripe.com/00w8wO1UN4XKfyW5CgcjS0d
+- **US Sales & Technical Concierge (SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 # Sell Digital Products. Keep the Platform Fee.
 
 ## `zero-fee-storefront-kit` — a self-hosted storefront on Cloudflare Workers + D1 + Stripe + Resend. $49 one-time. $0/mo hosting. 0% platform fee.
